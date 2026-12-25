@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Where could my rank take me? Transfer projection</title>
+<title>Possible Transfer projection</title>
 <meta name="description" content="An unofficial projection of this year's rotational transfer, worked out from last year's order.">
 <!-- Typeface: IBM Plex Sans Condensed, copyright IBM Corp., SIL Open Font License 1.1 (https://scripts.sil.org/OFL). -->
 <style>
@@ -169,7 +169,7 @@ footer { margin-top: 2.5rem; padding-top: 0.8rem; color: var(--ink-2); font-size
 <body>
 <main>
   <header>
-    <span class="unofficial">Unofficial estimate, not an allotment</span>
+    <span class="unofficial">Unofficial exercise 25.12.2026</span>
     <h1>Where could my rank take me?</h1>
     <p class="lede measure">A projection of this year’s rotational transfer for <span id="count-officers" class="num">450</span> officers and <span id="count-ministries" class="num">53</span> ministries, worked out from the pattern in last year’s order.</p>
   </header>
@@ -260,28 +260,7 @@ footer { margin-top: 2.5rem; padding-top: 0.8rem; color: var(--ink-2); font-size
     </div>
   </section>
 
-  <section class="about" aria-labelledby="about-title">
-    <h2 id="about-title">What this is, and how far to trust it</h2>
-    <p class="measure">Last year’s transfer order shows who got which ministry in seniority order. From it, each ministry gets a pull: how often officers picked it when it still had a seat. This page then plays out this year’s transfer thousands of times. In each one the officers take their turn in rank order and pick among the ministries open to them in proportion to pull. Nobody moves within their own group, nobody takes a seat that would leave a later officer with only their own group to go to, and the seats in a ministry are the posts its outgoing officers leave behind.</p>
-    <details>
-      <summary>How good are the chances?</summary>
-      <p class="measure">Tested on last year’s ranked officers that the model had not seen, things it called about 16% likely happened about 16% of the time. But where one officer ends up is hard to call: its first guess was right for about 1 officer in 4, and the real ministry was among its first three guesses for nearly half. When a ministry runs out of seats is steadier than where any one person goes.</p>
-    </details>
-    <details>
-      <summary>What does it assume?</summary>
-      <p class="measure">That officers choose in rank order, that ministries pull this year as they did last year, and that the officer at every rank takes part. A ministry that was not in last year’s order is given the pull of a typical one. If preferences shift this year, the chances shift with them.</p>
-    </details>
-    <details>
-      <summary>Ranked officers only, or ranked and unranked?</summary>
-      <p class="measure">Last year <span id="ranked-n" class="num"></span> officers had a seniority rank and <span id="unranked-n" class="num"></span> did not. “Ranked officers only” learns from those with a rank, whose order is known. “Ranked and unranked” also learns from where the others went, treating them as coming after the last ranked officer in an unknown order. That mostly changes the ministries that fill towards the end.</p>
-    </details>
-    <details>
-      <summary>Why does “Run again” change the figures a little?</summary>
-      <p class="measure">Each run draws its simulated orders afresh. With more orders the figures move less from one run to the next, and take longer to work out.</p>
-    </details>
-  </section>
-
-  <footer class="measure">This page is not from the Department of Personnel and Training or any ministry, and nothing on it is an allotment. It holds seniority ranks, present ministries and groups, without names. Everything is worked out on this device; nothing is sent anywhere.</footer>
+  <footer class="measure">RTP Analysis</footer>
 </main>
 <script>
 /* The simulation behind the tool. No page code here, so it can be tested on its own.
